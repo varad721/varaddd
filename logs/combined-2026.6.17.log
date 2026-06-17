@@ -1,0 +1,410 @@
+{"level":30,"time":1781707028381,"pid":13912,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781707028381,"pid":13912,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781707028405,"pid":13912,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781707028650,"pid":13912,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781707028651,"pid":13912,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781707028652,"pid":13912,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781707028654,"pid":13912,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781707028655,"pid":13912,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781707028659,"pid":13912,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781707028659,"pid":13912,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781707028660,"pid":13912,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781707028662,"pid":13912,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781707028662,"pid":13912,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781707028669,"pid":13912,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781707028669,"pid":13912,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781707028670,"pid":13912,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781707028670,"pid":13912,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781707028671,"pid":13912,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781707028671,"pid":13912,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781707028671,"pid":13912,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781707028671,"pid":13912,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781707028672,"pid":13912,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781707028672,"pid":13912,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781707028672,"pid":13912,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781707028673,"pid":13912,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781707028674,"pid":13912,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781707028675,"pid":13912,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781707028678,"pid":13912,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781707028678,"pid":13912,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781707028679,"pid":13912,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781707028692,"pid":13912,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781707028692,"pid":13912,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781707028693,"pid":13912,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781707028693,"pid":13912,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781707028693,"pid":13912,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781707028694,"pid":13912,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781707028712,"pid":13912,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781707029261,"pid":13912,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781707029261,"pid":13912,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781707029545,"pid":13912,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781707029554,"pid":13912,"hostname":"varad","err":{"type":"Error","message":"querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"ECONNREFUSED","syscall":"querySrv","hostname":"_mongodb._tcp.varad.151nw20.mongodb.net"},"msg":"Mongoose: Failed to connect to database: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net"}
+{"level":30,"time":1781707212317,"pid":10556,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781707212318,"pid":10556,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781707212338,"pid":10556,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781707212547,"pid":10556,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781707212547,"pid":10556,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781707212548,"pid":10556,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781707212549,"pid":10556,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781707212550,"pid":10556,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781707212554,"pid":10556,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781707212554,"pid":10556,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781707212555,"pid":10556,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781707212557,"pid":10556,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781707212557,"pid":10556,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781707212563,"pid":10556,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781707212563,"pid":10556,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781707212564,"pid":10556,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781707212564,"pid":10556,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781707212564,"pid":10556,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781707212564,"pid":10556,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781707212564,"pid":10556,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781707212565,"pid":10556,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781707212565,"pid":10556,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781707212565,"pid":10556,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781707212566,"pid":10556,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781707212566,"pid":10556,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781707212567,"pid":10556,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781707212568,"pid":10556,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781707212570,"pid":10556,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781707212571,"pid":10556,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781707212571,"pid":10556,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781707212582,"pid":10556,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781707212583,"pid":10556,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781707212583,"pid":10556,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781707212583,"pid":10556,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781707212583,"pid":10556,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781707212583,"pid":10556,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781707212598,"pid":10556,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781707213105,"pid":10556,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781707213105,"pid":10556,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781707213383,"pid":10556,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781707213391,"pid":10556,"hostname":"varad","err":{"type":"Error","message":"querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"ECONNREFUSED","syscall":"querySrv","hostname":"_mongodb._tcp.varad.151nw20.mongodb.net"},"msg":"Mongoose: Failed to connect to database: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net"}
+{"level":30,"time":1781707583071,"pid":3228,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781707583072,"pid":3228,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781707583096,"pid":3228,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781707583299,"pid":3228,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781707583300,"pid":3228,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781707583301,"pid":3228,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781707583303,"pid":3228,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781707583303,"pid":3228,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781707583308,"pid":3228,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781707583308,"pid":3228,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781707583309,"pid":3228,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781707583311,"pid":3228,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781707583311,"pid":3228,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781707583316,"pid":3228,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781707583317,"pid":3228,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781707583317,"pid":3228,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781707583318,"pid":3228,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781707583318,"pid":3228,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781707583318,"pid":3228,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781707583319,"pid":3228,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781707583319,"pid":3228,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781707583319,"pid":3228,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781707583320,"pid":3228,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781707583320,"pid":3228,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781707583321,"pid":3228,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781707583322,"pid":3228,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781707583322,"pid":3228,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781707583325,"pid":3228,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781707583325,"pid":3228,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781707583326,"pid":3228,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781707583337,"pid":3228,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781707583337,"pid":3228,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781707583337,"pid":3228,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781707583338,"pid":3228,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781707583338,"pid":3228,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781707583338,"pid":3228,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781707583355,"pid":3228,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781707583801,"pid":3228,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781707583801,"pid":3228,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781707584079,"pid":3228,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781707584086,"pid":3228,"hostname":"varad","err":{"type":"Error","message":"querySrv EBADNAME _mongodb._tcp.123>","stack":"Error: querySrv EBADNAME _mongodb._tcp.123>\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"EBADNAME","syscall":"querySrv","hostname":"_mongodb._tcp.123>"},"msg":"Mongoose: Failed to connect to database: querySrv EBADNAME _mongodb._tcp.123>"}
+{"level":30,"time":1781707654766,"pid":18132,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781707654767,"pid":18132,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781707654786,"pid":18132,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781707654980,"pid":18132,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781707654981,"pid":18132,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781707654981,"pid":18132,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781707654982,"pid":18132,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781707654983,"pid":18132,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781707654989,"pid":18132,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781707654989,"pid":18132,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781707654990,"pid":18132,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781707654992,"pid":18132,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781707654992,"pid":18132,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781707654999,"pid":18132,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781707655000,"pid":18132,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781707655000,"pid":18132,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781707655001,"pid":18132,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781707655001,"pid":18132,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781707655001,"pid":18132,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781707655002,"pid":18132,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781707655002,"pid":18132,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781707655002,"pid":18132,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781707655003,"pid":18132,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781707655003,"pid":18132,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781707655004,"pid":18132,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781707655005,"pid":18132,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781707655006,"pid":18132,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781707655008,"pid":18132,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781707655009,"pid":18132,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781707655009,"pid":18132,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781707655022,"pid":18132,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781707655022,"pid":18132,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781707655022,"pid":18132,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781707655023,"pid":18132,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781707655023,"pid":18132,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781707655023,"pid":18132,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781707655040,"pid":18132,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781707655575,"pid":18132,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781707655575,"pid":18132,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781707655834,"pid":18132,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781707655841,"pid":18132,"hostname":"varad","err":{"type":"Error","message":"querySrv EBADNAME _mongodb._tcp.123>","stack":"Error: querySrv EBADNAME _mongodb._tcp.123>\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"EBADNAME","syscall":"querySrv","hostname":"_mongodb._tcp.123>"},"msg":"Mongoose: Failed to connect to database: querySrv EBADNAME _mongodb._tcp.123>"}
+{"level":30,"time":1781707715363,"pid":2772,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781707715364,"pid":2772,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781707715383,"pid":2772,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781707715567,"pid":2772,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781707715568,"pid":2772,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781707715569,"pid":2772,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781707715570,"pid":2772,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781707715571,"pid":2772,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781707715575,"pid":2772,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781707715575,"pid":2772,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781707715576,"pid":2772,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781707715583,"pid":2772,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781707715584,"pid":2772,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781707715596,"pid":2772,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781707715597,"pid":2772,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781707715597,"pid":2772,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781707715597,"pid":2772,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781707715598,"pid":2772,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781707715598,"pid":2772,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781707715598,"pid":2772,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781707715598,"pid":2772,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781707715599,"pid":2772,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781707715599,"pid":2772,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781707715599,"pid":2772,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781707715600,"pid":2772,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781707715601,"pid":2772,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781707715601,"pid":2772,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781707715604,"pid":2772,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781707715604,"pid":2772,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781707715605,"pid":2772,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781707715615,"pid":2772,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781707715615,"pid":2772,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781707715615,"pid":2772,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781707715616,"pid":2772,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781707715616,"pid":2772,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781707715616,"pid":2772,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781707715632,"pid":2772,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781707716198,"pid":2772,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781707716198,"pid":2772,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781707716462,"pid":2772,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781707716469,"pid":2772,"hostname":"varad","err":{"type":"Error","message":"querySrv EBADNAME _mongodb._tcp.123>","stack":"Error: querySrv EBADNAME _mongodb._tcp.123>\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"EBADNAME","syscall":"querySrv","hostname":"_mongodb._tcp.123>"},"msg":"Mongoose: Failed to connect to database: querySrv EBADNAME _mongodb._tcp.123>"}
+{"level":30,"time":1781707774081,"pid":12792,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781707774082,"pid":12792,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781707774102,"pid":12792,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781707774308,"pid":12792,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781707774309,"pid":12792,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781707774310,"pid":12792,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781707774311,"pid":12792,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781707774312,"pid":12792,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781707774321,"pid":12792,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781707774322,"pid":12792,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781707774322,"pid":12792,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781707774324,"pid":12792,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781707774325,"pid":12792,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781707774330,"pid":12792,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781707774331,"pid":12792,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781707774331,"pid":12792,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781707774332,"pid":12792,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781707774332,"pid":12792,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781707774332,"pid":12792,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781707774332,"pid":12792,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781707774332,"pid":12792,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781707774333,"pid":12792,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781707774333,"pid":12792,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781707774334,"pid":12792,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781707774334,"pid":12792,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781707774335,"pid":12792,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781707774336,"pid":12792,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781707774339,"pid":12792,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781707774339,"pid":12792,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781707774339,"pid":12792,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781707774351,"pid":12792,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781707774351,"pid":12792,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781707774351,"pid":12792,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781707774351,"pid":12792,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781707774351,"pid":12792,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781707774352,"pid":12792,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781707774367,"pid":12792,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781707774857,"pid":12792,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781707774857,"pid":12792,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781707775124,"pid":12792,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781707775125,"pid":12792,"hostname":"varad","err":{"type":"MongoParseError","message":"Invalid scheme, expected connection string to start with \"mongodb://\" or \"mongodb+srv://\"","stack":"MongoParseError: Invalid scheme, expected connection string to start with \"mongodb://\" or \"mongodb+srv://\"\n    at new ConnectionString (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\node_modules\\mongodb-connection-string-url\\lib\\index.js:86:19)\n    at parseOptions (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\node_modules\\mongoose\\node_modules\\mongodb\\lib\\connection_string.js:197:17)\n    at new MongoClient (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\node_modules\\mongoose\\node_modules\\mongodb\\lib\\mongo_client.js:68:61)\n    at NativeConnection.createClient (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\node_modules\\mongoose\\lib\\drivers\\node-mongodb-native\\connection.js:343:14)\n    at NativeConnection.openUri (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\node_modules\\mongoose\\lib\\connection.js:1075:34)\n    at Mongoose.connect (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\node_modules\\mongoose\\lib\\mongoose.js:450:15)\n    at Object.initializeMongoose (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\src\\database\\mongoose.js:11:22)\n    at module.<computed>.<computed> (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\dashboard\\app.js:1:13301)\n    at Object.cBjxA (C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\bot.js:1:15145)\n    at C:\\Users\\varad\\Downloads\\New folder (3)\\Discord-bot-dashboard-System-V4-main\\bot.js:1:15982"},"msg":"Mongoose: Failed to connect to database: Invalid scheme, expected connection string to start with \"mongodb://\" or \"mongodb+srv://\""}
+{"level":30,"time":1781707823480,"pid":17728,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781707823480,"pid":17728,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781707823501,"pid":17728,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781707823691,"pid":17728,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781707823691,"pid":17728,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781707823692,"pid":17728,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781707823693,"pid":17728,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781707823694,"pid":17728,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781707823697,"pid":17728,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781707823698,"pid":17728,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781707823698,"pid":17728,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781707823709,"pid":17728,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781707823710,"pid":17728,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781707823723,"pid":17728,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781707823724,"pid":17728,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781707823724,"pid":17728,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781707823724,"pid":17728,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781707823725,"pid":17728,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781707823725,"pid":17728,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781707823725,"pid":17728,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781707823725,"pid":17728,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781707823725,"pid":17728,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781707823726,"pid":17728,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781707823726,"pid":17728,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781707823727,"pid":17728,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781707823728,"pid":17728,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781707823728,"pid":17728,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781707823731,"pid":17728,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781707823731,"pid":17728,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781707823731,"pid":17728,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781707823743,"pid":17728,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781707823743,"pid":17728,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781707823743,"pid":17728,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781707823744,"pid":17728,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781707823744,"pid":17728,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781707823744,"pid":17728,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781707823759,"pid":17728,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781707824248,"pid":17728,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781707824249,"pid":17728,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781707824516,"pid":17728,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781707824525,"pid":17728,"hostname":"varad","err":{"type":"Error","message":"querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"ECONNREFUSED","syscall":"querySrv","hostname":"_mongodb._tcp.varad.151nw20.mongodb.net"},"msg":"Mongoose: Failed to connect to database: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net"}
+{"level":30,"time":1781707975194,"pid":19392,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781707975195,"pid":19392,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781707975216,"pid":19392,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781707975405,"pid":19392,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781707975406,"pid":19392,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781707975407,"pid":19392,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781707975408,"pid":19392,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781707975408,"pid":19392,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781707975412,"pid":19392,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781707975413,"pid":19392,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781707975413,"pid":19392,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781707975424,"pid":19392,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781707975425,"pid":19392,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781707975441,"pid":19392,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781707975441,"pid":19392,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781707975442,"pid":19392,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781707975442,"pid":19392,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781707975442,"pid":19392,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781707975442,"pid":19392,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781707975443,"pid":19392,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781707975443,"pid":19392,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781707975443,"pid":19392,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781707975443,"pid":19392,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781707975444,"pid":19392,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781707975444,"pid":19392,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781707975445,"pid":19392,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781707975446,"pid":19392,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781707975448,"pid":19392,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781707975448,"pid":19392,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781707975449,"pid":19392,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781707975460,"pid":19392,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781707975460,"pid":19392,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781707975460,"pid":19392,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781707975461,"pid":19392,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781707975461,"pid":19392,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781707975461,"pid":19392,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781707975476,"pid":19392,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781707975917,"pid":19392,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781707975917,"pid":19392,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781707976179,"pid":19392,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781707976187,"pid":19392,"hostname":"varad","err":{"type":"Error","message":"querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"ECONNREFUSED","syscall":"querySrv","hostname":"_mongodb._tcp.varad.151nw20.mongodb.net"},"msg":"Mongoose: Failed to connect to database: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net"}
+{"level":30,"time":1781708048919,"pid":14424,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781708048920,"pid":14424,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781708048940,"pid":14424,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781708049136,"pid":14424,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781708049137,"pid":14424,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781708049139,"pid":14424,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781708049144,"pid":14424,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781708049145,"pid":14424,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781708049149,"pid":14424,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781708049150,"pid":14424,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781708049150,"pid":14424,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781708049153,"pid":14424,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781708049154,"pid":14424,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781708049160,"pid":14424,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781708049160,"pid":14424,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781708049161,"pid":14424,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781708049161,"pid":14424,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781708049161,"pid":14424,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781708049161,"pid":14424,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781708049161,"pid":14424,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781708049162,"pid":14424,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781708049162,"pid":14424,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781708049162,"pid":14424,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781708049163,"pid":14424,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781708049163,"pid":14424,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781708049164,"pid":14424,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781708049165,"pid":14424,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781708049167,"pid":14424,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781708049168,"pid":14424,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781708049168,"pid":14424,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781708049180,"pid":14424,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781708049180,"pid":14424,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781708049180,"pid":14424,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781708049181,"pid":14424,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781708049181,"pid":14424,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781708049181,"pid":14424,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781708049197,"pid":14424,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781708049652,"pid":14424,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781708049653,"pid":14424,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781708049990,"pid":14424,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781708050002,"pid":14424,"hostname":"varad","err":{"type":"Error","message":"querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"ECONNREFUSED","syscall":"querySrv","hostname":"_mongodb._tcp.varad.151nw20.mongodb.net"},"msg":"Mongoose: Failed to connect to database: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net"}
+{"level":30,"time":1781709947775,"pid":19656,"hostname":"varad","msg":"Validating config file and environment variables"}
+{"level":40,"time":1781709947775,"pid":19656,"hostname":"varad","msg":"config.js: SUPPORT_SERVER is not provided"}
+{"level":30,"time":1781709947796,"pid":19656,"hostname":"varad","msg":"Loading commands..."}
+{"level":20,"time":1781709947977,"pid":19656,"hostname":"varad","msg":"Skipping slash command avatar. Disabled!"}
+{"level":20,"time":1781709947978,"pid":19656,"hostname":"varad","msg":"Skipping slash command botinvite. Disabled!"}
+{"level":20,"time":1781709947978,"pid":19656,"hostname":"varad","msg":"Skipping slash command botstats. Disabled!"}
+{"level":20,"time":1781709947979,"pid":19656,"hostname":"varad","msg":"Skipping slash command channelinfo. Disabled!"}
+{"level":20,"time":1781709947980,"pid":19656,"hostname":"varad","msg":"Skipping slash command emojiinfo. Disabled!"}
+{"level":20,"time":1781709947984,"pid":19656,"hostname":"varad","msg":"Skipping slash command guildinfo. Disabled!"}
+{"level":20,"time":1781709947984,"pid":19656,"hostname":"varad","msg":"Skipping slash command uptime. Disabled!"}
+{"level":20,"time":1781709947985,"pid":19656,"hostname":"varad","msg":"Skipping slash command userinfo. Disabled!"}
+{"level":20,"time":1781709947986,"pid":19656,"hostname":"varad","msg":"Skipping command bot. Disabled!"}
+{"level":20,"time":1781709947987,"pid":19656,"hostname":"varad","msg":"Skipping command info. Disabled!"}
+{"level":20,"time":1781709947992,"pid":19656,"hostname":"varad","msg":"Skipping slash command deafen. Disabled!"}
+{"level":20,"time":1781709947992,"pid":19656,"hostname":"varad","msg":"Skipping slash command disconnect. Disabled!"}
+{"level":20,"time":1781709947993,"pid":19656,"hostname":"varad","msg":"Skipping slash command move. Disabled!"}
+{"level":20,"time":1781709947993,"pid":19656,"hostname":"varad","msg":"Skipping slash command purge. Disabled!"}
+{"level":20,"time":1781709947993,"pid":19656,"hostname":"varad","msg":"Skipping slash command purgeattach. Disabled!"}
+{"level":20,"time":1781709947993,"pid":19656,"hostname":"varad","msg":"Skipping slash command purgebots. Disabled!"}
+{"level":20,"time":1781709947994,"pid":19656,"hostname":"varad","msg":"Skipping slash command purgelinks. Disabled!"}
+{"level":20,"time":1781709947994,"pid":19656,"hostname":"varad","msg":"Skipping slash command purgetoken. Disabled!"}
+{"level":20,"time":1781709947994,"pid":19656,"hostname":"varad","msg":"Skipping slash command purgeuser. Disabled!"}
+{"level":20,"time":1781709947995,"pid":19656,"hostname":"varad","msg":"Skipping slash command undeafen. Disabled!"}
+{"level":20,"time":1781709947995,"pid":19656,"hostname":"varad","msg":"Skipping slash command vmute. Disabled!"}
+{"level":20,"time":1781709947995,"pid":19656,"hostname":"varad","msg":"Skipping slash command vunmute. Disabled!"}
+{"level":20,"time":1781709947997,"pid":19656,"hostname":"varad","msg":"Skipping command purge. Disabled!"}
+{"level":20,"time":1781709947997,"pid":19656,"hostname":"varad","msg":"Skipping command voice. Disabled!"}
+{"level":20,"time":1781709948000,"pid":19656,"hostname":"varad","msg":"Skipping slash command eval. Disabled!"}
+{"level":20,"time":1781709948000,"pid":19656,"hostname":"varad","msg":"Skipping slash command leaveserver. Disabled!"}
+{"level":20,"time":1781709948000,"pid":19656,"hostname":"varad","msg":"Skipping slash command listservers. Disabled!"}
+{"level":30,"time":1781709948011,"pid":19656,"hostname":"varad","msg":"Loaded 91 commands"}
+{"level":30,"time":1781709948011,"pid":19656,"hostname":"varad","msg":"Loaded 72 slash commands"}
+{"level":30,"time":1781709948011,"pid":19656,"hostname":"varad","msg":"Loading contexts..."}
+{"level":30,"time":1781709948012,"pid":19656,"hostname":"varad","msg":"Loaded 1 USER contexts"}
+{"level":30,"time":1781709948012,"pid":19656,"hostname":"varad","msg":"Loaded 0 MESSAGE contexts"}
+{"level":30,"time":1781709948012,"pid":19656,"hostname":"varad","msg":"Loading events..."}
+{"level":30,"time":1781709948026,"pid":19656,"hostname":"varad","msg":"Loaded 15 events. Success (15) Failed (0)"}
+{"level":30,"time":1781709948406,"pid":19656,"hostname":"varad","msg":"VersionCheck: Your discord bot is up to date"}
+{"level":30,"time":1781709948406,"pid":19656,"hostname":"varad","msg":"Launching dashboard"}
+{"level":30,"time":1781709948653,"pid":19656,"hostname":"varad","msg":"Connecting to MongoDb..."}
+{"level":50,"time":1781709948661,"pid":19656,"hostname":"varad","err":{"type":"Error","message":"querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","code":"ECONNREFUSED","syscall":"querySrv","hostname":"_mongodb._tcp.varad.151nw20.mongodb.net"},"msg":"Mongoose: Failed to connect to database: querySrv ECONNREFUSED _mongodb._tcp.varad.151nw20.mongodb.net"}
